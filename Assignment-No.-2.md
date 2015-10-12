@@ -14,7 +14,7 @@ http://masters.donntu.org/2006/kita/podlesnaya/library/art10_7.jpg
 
 3)easy marketing
 
-4)Ease o training
+4)Easy training
 
 5)Security & backup
 
