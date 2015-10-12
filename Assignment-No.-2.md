@@ -36,7 +36,7 @@
 
 2.  A distributed database is a database in which storage devices are not all attached to a common processing unit such as the CPU,[1] controlled by a distributed database management system (together sometimes called a distributed database system). It may be stored in multiple computers, located in the same physical location; or may be dispersed over a network of interconnected computers
 
-http://meetings.ripe.net/ripe-38/presentations/enum-tech-ietf/img005.jpg
+![](http://meetings.ripe.net/ripe-38/presentations/enum-tech-ietf/img005.jpg)
 
 
 # Advantages of distributed database:
