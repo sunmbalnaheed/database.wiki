@@ -26,6 +26,10 @@ A centralised database (sometimes abbreviated CDB) is a database that is located
 
 5)Training of staff
 
+# Distributed database:
+
+A database that consists of two or more data files located at different sites on a computer network. Because the database is distributed, different users can access it without interfering with one another
+
 # Advantages of distributed database:
 
 1) In a distributed database, data can be stored in different systems like personal computers, servers, mainframes, etc.
