@@ -1,8 +1,11 @@
 # centrlised data:
 
-A centralised database (sometimes abbreviated CDB) is a database that is located, stored, and maintained in a single location. This location is most often a central computer or database system, for example a desktop or server CPU, or a mainframe computer. [1] In most cases, a centralised database would be used by an organisation (e.g. a business company) or an institution (e.g. a university.)
+1.   A centralised database (sometimes abbreviated CDB) is a database that is located, stored, and maintained in a single location. This location is most often a central computer or database system, for example a desktop or server CPU, or a mainframe computer. [1] In most cases, a centralised database would be used by an organisation (e.g. a business company) or an institution (e.g. a university.)
 
 2.  Centralised - where the database is physically in one location and users typically use an Internet connection to access it. Banks to use centralised databases
+
+http://masters.donntu.org/2006/kita/podlesnaya/library/art10_7.jpg
+
 
 # Advantages of centerlised database
 1)Data integrity
@@ -32,6 +35,9 @@ A centralised database (sometimes abbreviated CDB) is a database that is located
 1.  A database that consists of two or more data files located at different sites on a computer network. Because the database is distributed, different users can access it without interfering with one another
 
 2.  A distributed database is a database in which storage devices are not all attached to a common processing unit such as the CPU,[1] controlled by a distributed database management system (together sometimes called a distributed database system). It may be stored in multiple computers, located in the same physical location; or may be dispersed over a network of interconnected computers
+
+http://meetings.ripe.net/ripe-38/presentations/enum-tech-ietf/img005.jpg
+
 
 # Advantages of distributed database:
 
