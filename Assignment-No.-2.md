@@ -4,7 +4,7 @@
 
 2.  Centralised - where the database is physically in one location and users typically use an Internet connection to access it. Banks to use centralised databases
 
-http://masters.donntu.org/2006/kita/podlesnaya/library/art10_7.jpg
+![](http://masters.donntu.org/2006/kita/podlesnaya/library/art10_7.jpg)
 
 
 # Advantages of centerlised database
