@@ -1,5 +1,5 @@
 # Advantages or disadvantages of Relational or non Relational data base:-
-### Advantages:
+### Advantages of Relational data base:-
 1. Ease of use: The revision of any information as tables consisting of rows and columns is much easier to understand .
 
 2. Flexibility: Different tables from which information has to be linked and extracted can be easily manipulated by operators such as project and join to give information in the form in which it is desired.
@@ -14,7 +14,7 @@
 6. Data Manipulation Language: The possibility of responding to query by means of a language based on relational algebra and relational calculus e.g SQL is easy in the relational database approach. For data organized in other structure the query language either becomes complex or extremely limited in its capabilities.
 
 
-### Disadvantages :+1: 
+### Disadvantages of Relational data base:- 
 
 1. Performance: A major constraint and therefore disadvantage in the use of relational database system is machine performance. If the number of tables between which relationships to be established are large and the tables themselves effect the performance in responding to the sql queries.
 
