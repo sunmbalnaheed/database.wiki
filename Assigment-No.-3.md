@@ -38,3 +38,10 @@ SQL (Structured Query Language) is a programming language that is used to manage
 ### Non_SQL;
 The basic quality of NoSQL is that, it may not require fixed table schemas, usually avoid join operations, and typically scale horizontally. Academic researchers typically refer to these databases as structured storage, a term that includes classic relational databases as a subset.
 NoSQL database also trades off “ACID” (atomicity, consistency, isolation and durability). NoSQL databases, to varying degrees, even allow for the schema of data to differ from record to record. If there doesn’t exist schema or a table in NoSQL,
+No schema required:
+ Data can be inserted in a NoSQL database without first defining a rigid database schema
+Auto elasticity: NoSQL automatically spreads your data onto multiple servers without requiring application assistance. Servers can be added or removed from the data layer without application downtime.
+Auto elasticity:
+ NoSQL automatically spreads your data onto multiple servers without requiring application assistance. Servers can be added or removed from the data layer without application downtime.
+Integrated caching:
+ In order to increase data through and increase the performance advance NoSQL techniques cache data in system memory. 
