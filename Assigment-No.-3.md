@@ -22,3 +22,10 @@
 
 3. Slow extraction of meaning from data:  if the data is naturally organized in a hierarchical manner and stored as such, the hierarchical approach may give quick meaning for that data.
 
+### Advantages of Non Relational Database:-
+
+1.  No Fixed Schema : This, if feel is the biggest advantage of NoSQL databases. One doesn't need to know the structure of data before hand as it is with the RDBMS (requires a fixed schema)
+2.  Ability to handle big data better : Using Hadoop implementations in conjugation with NoSQL database
+3.  Lesser server cost : NoSQL databases use clusters of cheap commodity servers to manage the exploding data and transaction volumes, while RDBMS tends to rely on expensive proprietary servers and storage systems.
+
+### Disadvantages of Non Relational Database:-
