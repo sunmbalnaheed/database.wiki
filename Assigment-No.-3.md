@@ -29,3 +29,12 @@
 3.  Lesser server cost : NoSQL databases use clusters of cheap commodity servers to manage the exploding data and transaction volumes, while RDBMS tends to rely on expensive proprietary servers and storage systems.
 
 ### Disadvantages of Non Relational Database:-
+
+# SQL Vs Non_SQL Database;-
+### SQL:
+about SQL database, the basic concept is that, it has is Relational database. Yes! SQL database is a relational database. So what exactly is a relational database? Relational database strictly uses relations (frequently called as tables) to store data. A relational database matches data by using common characteristics found in the dataset. And the resulting group is termed as Schema.
+**So how does SQL help?**
+SQL (Structured Query Language) is a programming language that is used to manage data in relational database’s. Microsoft SQL server is a best example. Microsoft SQL server is a relational database that is used to store and retrieve data by applications either on the same computers or over the network.
+### Non_SQL;
+The basic quality of NoSQL is that, it may not require fixed table schemas, usually avoid join operations, and typically scale horizontally. Academic researchers typically refer to these databases as structured storage, a term that includes classic relational databases as a subset.
+NoSQL database also trades off “ACID” (atomicity, consistency, isolation and durability). NoSQL databases, to varying degrees, even allow for the schema of data to differ from record to record. If there doesn’t exist schema or a table in NoSQL,
