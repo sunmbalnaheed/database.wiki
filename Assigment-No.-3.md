@@ -30,6 +30,15 @@
 
 ### Disadvantages of Non Relational Database:-
 
+1.   Compromised Consistency
+
+2.   Compromised Reliability
+
+3.   Lack of standardization
+
+4.   Less security
+
+
 # SQL Vs Non_SQL Database;-
 ### SQL:
 about SQL database, the basic concept is that, it has is Relational database. Yes! SQL database is a relational database. So what exactly is a relational database? Relational database strictly uses relations (frequently called as tables) to store data. A relational database matches data by using common characteristics found in the dataset. And the resulting group is termed as Schema.
