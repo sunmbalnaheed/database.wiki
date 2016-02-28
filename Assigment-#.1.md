@@ -9,6 +9,23 @@ An object can be a variable, a data structure, or a function. In class-based obj
 ## Q#2: Difference between local and class variable?
 
 ****local:****  A local variable in Java is a variable that’s declared within the body of a method. Then you can use the variable only within that method. Other methods in the class aren’t even aware that the variable exists
+
 ****class var:****The class variables must have the keyword static as the modifier and are declared inside a class body but outside of any method bodies.
 Only one copy of class variables are created from the point the class is loaded into the JVM until the the class is unloaded, regardless of the number of object instances that are created from that class.
 If one object instance of that class changes the value of a class variable then all the other instances see the same changed value.
+
+## Q#3: What is Constructor?
+
+Constructor in java is a special type of method that is used to initialize the object.
+Java constructor is invoked at the time of object creation. It constructs the values i.e. provides data for the object that is why it is known as constructor.
+Rules for creating java constructor
+There are basically two rules defined for the constructor.
+Constructor name must be same as its class name
+Constructor must have no explicit return type
+
+## Q#4: What is getter and setter?
+
+: Variables are kept private to hide data and its implementation. For this, to access variables
+we use getter and setter (idioms) getter is used to get value and return any value.
+Setter is used to set the value of that variable that is taken by getter for every variable
+that is done private.
