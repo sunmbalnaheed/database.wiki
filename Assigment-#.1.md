@@ -29,8 +29,10 @@ Constructor must have no explicit return type
 we use getter and setter (idioms) getter is used to get value and return any value.
 Setter is used to set the value of that variable that is taken by getter for every variable
 that is done private.
-Q#5: What are the modifiers in Java?
-Ans: Modifiers are keywords that you add to those definitions to change their meanings. The Java language has a wide variety of modifiers, including the following:
+
+## Q#5: What are the modifiers in Java?
+
+ Modifiers are keywords that you add to those definitions to change their meanings. The Java language has a wide variety of modifiers, including the following:
 1)Java Access control Modifiers.
 2)Non Access Modifiers.
 
