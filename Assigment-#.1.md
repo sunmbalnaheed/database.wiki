@@ -29,3 +29,23 @@ Constructor must have no explicit return type
 we use getter and setter (idioms) getter is used to get value and return any value.
 Setter is used to set the value of that variable that is taken by getter for every variable
 that is done private.
+
+## Q#6: What is java access modifier?
+
+## Types of Modifier
+1 ACCESS Modifier
+
+2 Non Access Modifier
+
+## ACCESS MODIFIER IN JAVA
+..private
+
+..public
+
+..protected
+
+## PRIVATE ACCESS MODIFIER
+. Methods, Variables and Constructors that are declared private can only be accessed within the declared class itself. Private access modifier is the most restrictive access level. Class and interfaces cannot be private. Variables that are declared private can be accessed outside the class if public getter methods are present in the class. Using the private modifier is the main way that an object encapsulates itself and hide data from the outside world.
+
+## Public access Modifier
+A class, method, constructor, interface etc declared public can be accessed from any other class. Therefore fields, methods, blocks declared inside a public class can be accessed from any class belonging to the Java Universe.
