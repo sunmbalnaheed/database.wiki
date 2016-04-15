@@ -1,4 +1,4 @@
-package stackJava1;
+package stackJava;
 
 public class StackJava {
 
